@@ -1,0 +1,4 @@
+numpy>=1.24,<3
+Pillow>=10.1,<14
+pyvirtualcam==0.15.0
+pyserial==3.5

@@ -1,0 +1,59 @@
+{
+  "poll_interval_ms": 300,
+  "confirm_delay_ms": 1000,
+  "post_click_verify_delay_ms": 1200,
+  "max_retry_cycles": 5,
+  "reference_window_size": {"width": 560, "height": 280},
+  "window_match": {
+    "title_contains": "测试弹窗",
+    "title_regex": "",
+    "class_name": "",
+    "process_name": "",
+    "require_visible": true
+  },
+  "pixel_check": {
+    "enabled": true,
+    "default_tolerance": 15,
+    "points": [
+      { "name": "特征点1", "dx": 80, "dy": 85, "r": 255, "g": 210, "b": 120 },
+      { "name": "特征点2", "dx": 280, "dy": 85, "r": 255, "g": 210, "b": 120 },
+      { "name": "特征点3", "dx": 480, "dy": 85, "r": 255, "g": 210, "b": 120 }
+    ]
+  },
+  "powershell_actions": {
+    "enabled": true,
+    "commands": [
+      "Invoke-RestMethod -Method Post http://127.0.0.1:8765/random"
+    ],
+    "wait_for_completion": true,
+    "timeout_seconds": 15,
+    "continue_on_error": true
+  },
+  "click_sequence": {
+    "focus_window": true,
+    "restore_cursor": true,
+    "delay_after_ps_ms": 250,
+    "steps": [
+      {
+        "name": "按钮1",
+        "x": 160,
+        "y": 220,
+        "relative_to_window": true,
+        "button": "left",
+        "clicks": 1,
+        "delay_before_ms": 120,
+        "delay_after_ms": 200
+      },
+      {
+        "name": "按钮2",
+        "x": 410,
+        "y": 220,
+        "relative_to_window": true,
+        "button": "left",
+        "clicks": 1,
+        "delay_before_ms": 120,
+        "delay_after_ms": 200
+      }
+    ]
+  }
+}

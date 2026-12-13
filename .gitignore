@@ -1,0 +1,28 @@
+# Build outputs and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+.pytest_cache/
+*.exe
+*.zip
+
+# Local runtime data — publish config.example.json instead
+/local_state.json
+/photocam/config.json
+/watcher/config.json
+/photocam/photos/*
+!/photocam/photos/.gitkeep
+/watcher/.cache/
+/技术路线与功能架构审查文档.md
+
+# Logs and editor files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

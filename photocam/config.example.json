@@ -1,0 +1,29 @@
+{
+  "camera": {"width": 1920, "height": 1080, "fps": 30},
+  "photos": {
+    "directory": "photos",
+    "fit": "letterbox",
+    "cache_size": 16,
+    "ask_folder_on_start": false,
+    "recursive": false,
+    "switch_mode": "sequential",
+    "shuffle_no_repeat": true,
+    "random_zoom": true
+  },
+  "http": {"enabled": true, "port": 8765},
+  "udp": {"enabled": false, "port": 8766},
+  "serial": {
+    "enabled": false,
+    "port": "COM3",
+    "baudrate": 115200,
+    "mode": "text",
+    "text_commands": {"NEXT": "next", "PREV": "prev", "RANDOM": "random"},
+    "byte_commands": {"01": "next", "02": "prev"},
+    "pin": "CTS",
+    "edge": "rising",
+    "action": "next",
+    "debounce_ms": 100,
+    "poll_ms": 10,
+    "reconnect_ms": 2000
+  }
+}

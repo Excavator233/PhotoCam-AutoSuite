@@ -1,0 +1,5 @@
+numpy==2.5.5
+Pillow==13.0.0
+pyvirtualcam==0.15.0
+pyserial==3.5
+pyinstaller==6.22.3
